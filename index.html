@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio Wabside</title>
+  <meta name="description" content="Portofolio pribadi — desain modern, responsif, HTML & CSS saja." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">MRA</div>
+        <div>
+          <div style="font-weight:800">M.Ridho Akbar</div>
+          <div style="color:var(--muted);font-size:13px;margin-top:4px">Mahasiswa UNIMED</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Tentang</a>
+        <a href="#projects">Riwayat Pendidikan</a>
+        <a href="#skills">Hobi</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="grid">
+      <aside class="sidebar">
+        <div class="photo">
+          <img src="poto diri.jpg" alt="Foto"> 
+        </div>
+        <div class="name">M.Ridho Akbar</div>
+        <div class="title"></div>
+        <p class="about">Halo semua, perkenalkan saya M Ridho Akbar. Saya lahir di Medan, 11 April 2007. Saya sekarang sedang menjalankan kuliah di Universitas Negeri Medan.</p>
+
+        <div class="meta">
+          <div class="chip">Email: ridho241356@gmail.com</div>
+          <div class="chip">Instagram: ridhoakbar._</div>
+        </div>
+
+        <div class="skills">
+          <h3 style="margin-bottom:10px">Cita-cita</h3>
+          <div class="skill">
+             <div class="label"><span>Programer</span></div>
+          </div>
+          <div class="skill">
+            <div class="label"><span>Membahagiakan kedua orang tua</span></div>
+          </div>
+        </div>
+      </aside>
+
+      <section class="main">
+        <div class="section" id="about">
+          <h2>Halo! Saya Ridho — seorang pemula yang membuat website tentang portofolio </h2>
+          <p style="color:var(--muted);line-height:1.6">Saya adalah mahasiswa baru di Universitas Negeri Medan. Jurusan Matematika dan Ilmu Pengetahuan Alam dengan prodi Ilmu Komputer.</p>
+          <div class="cta-row">
+            <button class="btn btn-primary">Download CV</button>
+            <button class="btn btn-ghost">Lihat LinkedIn</button>
+          </div>
+        </div>
+
+        <div class="section" id="projects">
+          <h2>Riwayat Pendidikan</h2>
+          <div class="projects">
+            <article class="project">
+              <div>
+                <h3>Sekolah Dasar</h3>
+                <p>SD Free Methosdist 2</p>
+              </div>
+              <div class="tags">
+                <span class="tag">2013-2019</span>
+              </div>
+            </article>
+
+            <article class="project">
+              <div>
+                <h3>Sekolah Menengah Pertama</h3>
+                <p>Mts DARUL ARAFAH</p>
+              </div>
+              <div class="tags">
+                <span class="tag">2019-2022</span>
+              </div>
+            </article>
+
+            <article class="project">
+              <div>
+                <h3>Sekolah Menengah Akhir</h3>
+                <p>MAS DARUL ARAFAH</p>
+              </div>
+              <div class="tags">
+                <span class="tag">2022-2025</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="section" id="skills">
+          <h2>Hobi & Kegemaran</h2>
+          <p style="color:var(--muted)">Healing dan bermain game</p>
+        </div>
+
+        <div class="section" id="contact">
+          <h2>Hubungi Saya</h2>
+          <p style="color:var(--muted)">Masih ingin tahu tentang saya? Kirim pesan singkat dan saya akan membalas.</p>
+          <form onsubmit="alert('Form demo — tambahkan backend atau email handler untuk produksi.'); return false;">
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <input class="full" type="text" placeholder="Subjek" required>
+            <textarea class="full" rows="5" placeholder="Pesan" required></textarea>
+            <div class="full" style="display:flex;gap:10px;justify-content:flex-start">
+              <button class="btn btn-primary" type="submit">Kirim Pesan</button>
+              <button class="btn btn-ghost" type="button" onclick="document.querySelector('form').reset()">Reset</button>
+            </div>
+          </form>
+        </div>
+
+        <footer>
+          <div>© <span id="year"></span> M.Ridho Akbar</div>
+          <div>Made with ❤ • HTML & CSS</div>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+  </script>
+</body>
+</html>
